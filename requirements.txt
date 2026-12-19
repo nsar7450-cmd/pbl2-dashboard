@@ -1,1 +1,3 @@
-streamlit\npandas\nplotly\nopenpyxl\nopenai\n
+streamlit
+pandas
+plotly
